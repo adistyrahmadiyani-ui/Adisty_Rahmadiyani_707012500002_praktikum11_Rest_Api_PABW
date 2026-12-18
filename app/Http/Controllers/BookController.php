@@ -27,7 +27,6 @@ class BookController extends Controller
         }
 
         $book = Book::create($data);
-
         return response()->json($book, 201);
     }
 
